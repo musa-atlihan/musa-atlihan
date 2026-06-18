@@ -18,6 +18,9 @@
   <a href="https://github.com/recon-labs/recon-core">
     <img alt="Recon Core" src="https://img.shields.io/badge/open_source-Recon_Core-24292F?style=for-the-badge&logo=github&logoColor=white">
   </a>
+  <a href="https://musa-atlihan.github.io/">
+    <img alt="Blog" src="https://img.shields.io/badge/blog-musa--atlihan.github.io-0F766E?style=for-the-badge&logo=githubpages&logoColor=white">
+  </a>
 </p>
 
 <p align="center">
@@ -95,6 +98,33 @@ Recon Core is shaped around practical warehouse problems:
 - medallion-layer reconciliation
 - data quality rules that can live next to code
 
+## Writing
+
+<p>
+  <a href="https://musa-atlihan.github.io/blog/2026/06/17/reusable-regression-memory/">
+    <strong>Beyond TDD: Giving Coding Agents Reusable Regression Memory</strong>
+  </a><br>
+  <sub>Agents, testing, and preserving why regressions matter.</sub>
+</p>
+
+<p>
+  <a href="https://musa-atlihan.github.io/blog/2026/06/14/uber-data-quality-reliability-system/">
+    <strong>How Uber Turns Data Quality Checks Into a Reliability System</strong>
+  </a><br>
+  <sub>Data quality as reliability, monitoring, and operational response.</sub>
+</p>
+
+<p>
+  <a href="https://musa-atlihan.github.io/blog/2026/06/07/agent-os-agent-driven-development/">
+    <strong>What I Learned Building an Agent OS for Agent-Driven Development</strong>
+  </a><br>
+  <sub>Project rules, ADRs, milestone gates, and human-in-the-loop workflows.</sub>
+</p>
+
+<p>
+  <a href="https://musa-atlihan.github.io/">More posts on the blog -></a>
+</p>
+
 ## How I Think About Data Work
 
 ```text
@@ -135,5 +165,6 @@ I came into data engineering after studying statistical physics and simulation-h
 <p>
   <a href="https://www.linkedin.com/in/musa-atlihan">LinkedIn</a> |
   <a href="mailto:msatlihan@gmail.com">Email</a> |
+  <a href="https://musa-atlihan.github.io/">Blog</a> |
   <a href="https://github.com/recon-labs/recon-core">Recon Core</a>
 </p>
